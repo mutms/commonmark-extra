@@ -23,11 +23,11 @@ final class TaskIconRenderer implements NodeRendererInterface, ConfigurationAwar
         if ($node->isCompleted) {
             $label = $this->configuration->get('task/labels/completed');
             $label = htmlspecialchars($label);
-            return '<i class="fa-regular fa-square-check" aria-label="' . $label . '" />';
+            return '<i class="fa-regular fa-square-check" title="' . $label . '" />';
         } else {
             $label = $this->configuration->get('task/labels/notcompleted');
             $label = htmlspecialchars($label);
-            return '<i class="fa-regular fa-square" aria-label="' . $label . '" />';
+            return '<i class="fa-regular fa-square" title="' . $label . '" />';
         }
     }
 

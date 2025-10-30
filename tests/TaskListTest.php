@@ -9,8 +9,8 @@ class TaskListTest extends TestBase {
         $this->assertSame(
             '<p>Some text</p>
 <ul>
-<li><i class="fa-regular fa-square" aria-label="Task not completed" /> not yet</li>
-<li><i class="fa-regular fa-square-check" aria-label="Task completed" /> yes, yes</li>
+<li><i class="fa-regular fa-square" title="Task not completed" /> not yet</li>
+<li><i class="fa-regular fa-square-check" title="Task completed" /> yes, yes</li>
 <li>nothing</li>
 </ul>
 ',
